@@ -3,51 +3,51 @@
   "address": "510 N Watters Rd, Allen, TX 75013",
   "phone": "469.824.3022",
   "locationUrl": "https://www.crunch.com/locations/allen",
-  "scrapedAt": "2026-11-26T19:20:16.623Z",
-  "date": "2026-11-26",
+  "scrapedAt": "2026-11-27T19:15:26.802Z",
+  "date": "2026-11-27",
   "classCount": 5,
   "classes": [
     {
-      "name": "Top it Off",
-      "time": "8:30 am",
-      "duration": 30,
-      "instructor": "Serena G",
-      "tags": [
-        "unknown"
-      ]
-    },
-    {
-      "name": "Top to Bottom Burnout",
-      "time": "9:00 am",
-      "duration": 30,
-      "instructor": "Serena G",
-      "tags": [
-        "unknown"
-      ]
-    },
-    {
-      "name": "The Ride: Let the Beat Drop",
-      "time": "9:00 am",
+      "name": "Strong-er HIIT (HIITZone)",
+      "time": "5:30 am",
       "duration": 45,
-      "instructor": "Rachael C.",
-      "tags": [
-        "steady"
-      ]
-    },
-    {
-      "name": "ExtremeHIIT (HIITZone)",
-      "time": "9:30 am",
-      "duration": 45,
-      "instructor": "Deborah Y",
+      "instructor": "Serena G",
       "tags": [
         "intervals"
       ]
     },
     {
       "name": "Yoga Body Sculpt",
-      "time": "10:30 am",
+      "time": "8:30 am",
       "duration": 60,
-      "instructor": "Sangita R",
+      "instructor": "Dimple P",
+      "tags": [
+        "not_cardio"
+      ]
+    },
+    {
+      "name": "So You Think You Can't Dance",
+      "time": "9:30 am",
+      "duration": 60,
+      "instructor": "Mark L",
+      "tags": [
+        "steady"
+      ]
+    },
+    {
+      "name": "The Ride",
+      "time": "9:30 am",
+      "duration": 45,
+      "instructor": "Serena G",
+      "tags": [
+        "steady"
+      ]
+    },
+    {
+      "name": "P3 Pilates",
+      "time": "10:30 am",
+      "duration": 45,
+      "instructor": "Mona D",
       "tags": [
         "not_cardio"
       ]
