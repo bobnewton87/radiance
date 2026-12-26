@@ -3,26 +3,17 @@
   "address": "510 N Watters Rd, Allen, TX 75013",
   "phone": "469.824.3022",
   "locationUrl": "https://www.crunch.com/locations/allen",
-  "scrapedAt": "2026-12-24T16:55:17.561Z",
-  "date": "2026-12-24",
-  "classCount": 2,
+  "scrapedAt": "2026-12-26T15:57:49.673Z",
+  "date": "2026-12-26",
+  "classCount": 1,
   "classes": [
     {
-      "name": "Top it Off",
-      "time": "8:30 am",
-      "duration": 30,
-      "instructor": "Serena G",
+      "name": "ZUMBA ®",
+      "time": "10:00 am",
+      "duration": 60,
+      "instructor": "JoJo",
       "tags": [
-        "unknown"
-      ]
-    },
-    {
-      "name": "Top to Bottom Burnout",
-      "time": "9:00 am",
-      "duration": 30,
-      "instructor": "Serena G",
-      "tags": [
-        "unknown"
+        "steady"
       ]
     }
   ]
