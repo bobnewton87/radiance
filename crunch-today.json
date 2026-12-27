@@ -3,17 +3,35 @@
   "address": "510 N Watters Rd, Allen, TX 75013",
   "phone": "469.824.3022",
   "locationUrl": "https://www.crunch.com/locations/allen",
-  "scrapedAt": "2026-12-26T15:57:49.673Z",
-  "date": "2026-12-26",
-  "classCount": 1,
+  "scrapedAt": "2026-12-27T16:44:07.313Z",
+  "date": "2026-12-27",
+  "classCount": 3,
   "classes": [
     {
       "name": "ZUMBA ®",
-      "time": "10:00 am",
+      "time": "9:30 am",
       "duration": 60,
-      "instructor": "JoJo",
+      "instructor": "Mark L",
       "tags": [
         "steady"
+      ]
+    },
+    {
+      "name": "The Ride: Let the Beat Drop",
+      "time": "10:00 am",
+      "duration": 45,
+      "instructor": "Des",
+      "tags": [
+        "steady"
+      ]
+    },
+    {
+      "name": "P3 Pilates",
+      "time": "10:30 am",
+      "duration": 45,
+      "instructor": "Robyn R",
+      "tags": [
+        "not_cardio"
       ]
     }
   ]
