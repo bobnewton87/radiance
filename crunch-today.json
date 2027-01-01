@@ -3,13 +3,22 @@
   "address": "510 N Watters Rd, Allen, TX 75013",
   "phone": "469.824.3022",
   "locationUrl": "https://www.crunch.com/locations/allen",
-  "scrapedAt": "2026-12-31T17:36:57.407Z",
-  "date": "2026-12-31",
+  "scrapedAt": "2027-01-01T17:49:07.018Z",
+  "date": "2027-01-01",
   "classCount": 3,
   "classes": [
     {
-      "name": "The Ride: Let the Beat Drop",
-      "time": "5:30 am",
+      "name": "Yoga Body Sculpt",
+      "time": "8:30 am",
+      "duration": 60,
+      "instructor": "Dimple P",
+      "tags": [
+        "not_cardio"
+      ]
+    },
+    {
+      "name": "The Ride",
+      "time": "9:30 am",
       "duration": 45,
       "instructor": "Serena G",
       "tags": [
@@ -17,21 +26,12 @@
       ]
     },
     {
-      "name": "Top it Off",
-      "time": "8:30 am",
-      "duration": 30,
+      "name": "P3 Pilates",
+      "time": "10:30 am",
+      "duration": 45,
       "instructor": "Serena G",
       "tags": [
-        "unknown"
-      ]
-    },
-    {
-      "name": "Top to Bottom Burnout",
-      "time": "9:00 am",
-      "duration": 30,
-      "instructor": "Serena G",
-      "tags": [
-        "unknown"
+        "not_cardio"
       ]
     }
   ]
